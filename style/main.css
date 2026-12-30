@@ -1,56 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
+
+
 :root {
-  /* ================= Brand & Primary Colors ================= */
+    /* ================= Brand & Primary Colors ================= */
 
-  /* رنگ اصلی برند (سبز نعنایی/امرداد دکمه‌های جستجو، تگ‌ها و هایلایت‌ها) */
-  --primary-color: #10b981;
-  --primary-hover: #059669;
-  --primary-light: #d1fae5;
+    /* رنگ اصلی برند (سبز نعنایی/امرداد دکمه‌های جستجو، تگ‌ها و هایلایت‌ها) */
+    --primary-color: #10b981;
+    --primary-hover: #059669;
+    --primary-light: #d1fae5;
+    --primary-green: #047857;
 
-  /* رنگ فرعی/اکسنت (زرد/نارنجی ملایم برای ستاره‌ها و بج‌ها) */
-  --accent-color: #f59e0b;
-  --accent-light: #fef3c7;
+    /* فونت اصلی فیگما  */
+    --font-family: 'Lexend', sans-serif;
 
-  /* ================= Neutrals & Typography ================= */
-  /* تایتل‌های اصلی و تیترهای پررنگ (مشکی مایل به سرمه‌ای تیره) */
-  --text-main: #1b1c57;
-  
-  /* متن‌های بدنه، توضیحات و پاراگراف‌ها (خاکستری تیره) */
-  --text-secondary: #626687;
-  
-  /* متون کم‌اهمیت‌تر، پلیس‌هولدرها، آیکون‌های غیرفعال و خطوط فرعی */
-  --text-muted: #888b9e;
-  
-  /* خطوط جداکننده و بوردر کادرها و کارت‌ها */
-  --border-color: #e0e3eb;
+    --border-pill: 25px;
+    --padding-pill: 10px 15px;
 
-  /* ================= Backgrounds & Surface ================= */
-  /* پس‌زمینه اصلی صفحه */
-  --bg-main: #ffffff;
-  
-  /* پس‌زمینه روشن کارت‌ها، اینپوت‌ها یا بخش‌های ملایم */
-  --bg-secondary: #f8fafc;
-  
-  /* پس‌زمینه کارت‌های دارای گرادینت/بلور (سفید نیمه‌شفاف) */
-  --bg-card: rgba(255, 255, 255, 0.85);
+    /* رنگ فرعی/اکسنت (زرد/نارنجی ملایم برای ستاره‌ها و بج‌ها) */
+    --accent-color: #f59e0b;
+    --accent-light: #fef3c7;
 
-  /* گرادینت ملایم پشت بخش هیرو (حباب‌های مات رنگی پس‌زمینه) */
-  --gradient-glow-green: rgba(16, 185, 129, 0.2);
-  --gradient-glow-yellow: rgba(245, 158, 11, 0.2);
+    /* ================= Neutrals & Typography ================= */
+    /* تایتل‌های اصلی و تیترهای پررنگ (مشکی مایل به سرمه‌ای تیره) */
+    --text-main: #1b1c57;
 
-  /* ================= Shadows ================= */
-  /* شادو نرم باکس جستجو و کارت‌های شناور هیرو */
-  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  --shadow-card: 0 10px 25px -5px rgba(27, 28, 87, 0.1);
-  --shadow-float: 0 20px 30px -10px rgba(16, 185, 129, 0.15);
+    /* متن‌های بدنه، توضیحات و پاراگراف‌ها (خاکستری تیره) */
+    --text-secondary: #626687;
+
+    /* متون کم‌اهمیت‌تر، پلیس‌هولدرها، آیکون‌های غیرفعال و خطوط فرعی */
+    --text-muted: #888b9e;
+    /* سایز ها */
+    --page-padding: 5rem;
+
+
+    /* خطوط جداکننده و بوردر کادرها و کارت‌ها */
+    --border-color: #e0e3eb;
+
+    /* ================= Backgrounds & Surface ================= */
+    /* پس‌زمینه اصلی صفحه */
+    --bg-main: #ffffff;
+
+    /* پس‌زمینه روشن کارت‌ها، اینپوت‌ها یا بخش‌های ملایم */
+    --bg-secondary: #f8fafc;
+
+    /* پس‌زمینه کارت‌های دارای گرادینت/بلور (سفید نیمه‌شفاف) */
+    --bg-card: rgba(255, 255, 255, 0.85);
+
+    /* گرادینت ملایم پشت بخش هیرو (حباب‌های مات رنگی پس‌زمینه) */
+    --gradient-glow-green: rgba(24, 212, 149, 0.425);
+    --gradient-glow-yellow: rgba(245, 158, 11, 0.2);
+
+    /* ================= Shadows ================= */
+    /* شادو نرم باکس جستجو و کارت‌های شناور هیرو */
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    --shadow-card: 0 10px 25px -5px rgba(27, 28, 87, 0.1);
+    --shadow-float: 0 20px 30px -10px rgba(16, 185, 129, 0.15);
 }
 
 /* ================= Reset styles ================= */
 /* ریست کردن استایل های پیشفرض بر کل DOM */
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+body {
+    font-family: var(--font-family);
+    background: radial-gradient(circle at top left, var(--gradient-glow-green) 0%, transparent 70%);
+
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero-content h1,
+.hero-content p {
+    margin: 0;
+}
+
 /* ================= Header ================= */
 
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    /* که بیفته روی عکس‌ها و کلیک بخوره */
+    background: transparent;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem var(--page-padding);
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.nav-bar ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 23px;
+    list-style: none;
+}
+
+.nav-bar li a {
+    display: flex;
+    border: 1px solid var(--bg-secondary);
+    border-radius: var(--border-pill);
+    padding: 10px 15px;
+    color: var(--accent-light);
+    background: transparent;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s ease-in;
+}
+
+.nav-bar a:hover {
+    color: var(--primary-color);
+    background: var(--primary-light);
+
+}
+
+.sign-up-btn {
+    border: none;
+    border-radius: var(--border-pill);
+    color: var(--primary-green);
+    background: var(--primary-light);
+    padding: 15px 20px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bolder;
+    color: var(--text-main);
+    cursor: pointer;
+}
+
+/* ================= Hero section ================= */
+
+.hero-container {
+    display: flex;
+    width: 100%;
+}
+
+.hero-content {
+    margin-top: 130px;
+    width: 50%;
+    height: auto;
+    padding-right: 5rem;
+    padding-left: var(--page-padding);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: bolder;
+    color: var(--text-main);
+}
+
+.hero-content .empty-text {
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 1px var(--text-main);
+}
+
+.hero-content p {
+    color: var(--text-muted);
+}
+
+
+.form-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    /* یا رنگ بردر فیگما */
+    border-radius: var(--border-pill);
+}
+
+.search-input {
+    width: 100%;
+    /* بالا/پایین: 15px | راست: 130px | چپ: 50px */
+    padding: 15px 130px 15px 50px;
+    border: none;
+    border-radius: var(--border-pill);
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--accent-color);
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+}
+
+
+.search-btn {
+    position: absolute;
+    right: 3px;
+    border: none;
+    border-radius: var(--border-pill);
+    padding: var(--padding-pill);
+    font-weight: 800;
+    color: var(--primary-light);
+    background: var(--primary-color);
+    cursor: pointer;
+}
+
+.brands {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-visual {
+    width: 50%;
+}
+
+.hero-visual img {
+    max-width: 100%;
+    height: auto;
+}
