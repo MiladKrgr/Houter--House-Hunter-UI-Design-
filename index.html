@@ -1,64 +1,67 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Houter (House Hunter UI Design)</title>
-  </head>
-  <body>
-    <header class="header">
-      <div class="header-container">
-        <div class="logo">
-          <a href=""><img src="" alt="" /></a>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style/main.css">
+  <script src="https://kit.fontawesome.com/214c86f10e.js" crossorigin="anonymous"></script>
+  <title>Houter (House Hunter UI Design)</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">
+        <span>Houter</span>
+      </div>
+      <nav class="nav-bar">
+        <ul>
+          <li><a href="#about">about us</a></li>
+          <li><a href="#article">article</a></li>
+          <li><a href="#properties">properties</a></li>
+        </ul>
+      </nav>
+      <div class="sign-up">
+        <button class="sign-up-btn">sign up</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero-container">
+      <div class="hero-content">
+        <h1>Find the place to live your dreams easily here</h1>
+        <p>
+        <p>
+          Everything you need about finding your place, so you will no longer have to worry about your comfort.
+        </p>
+
+        </p>
+        <form class="form-section">
+          <span><i class="fa-solid fa-location-dot"></i></span>
+          <input id="search-input" name="search" type="text" placeholder="Search Location you want" aria-label="" />
+          <button class="search">Search <i class="fa-solid fa-chevron-right"> </button>
+        </form>
+        <div class="partnership">
+          <p class="partnership-title">Our Partnership</p>
         </div>
-        <nav class="nav-bar">
-          <ul>
-            <li><a href="#">about us</a></li>
-            <li><a href="#">article</a></li>
-            <li><a href="#">properties</a></li>
-          </ul>
-        </nav>
-        <div class="sign-up">
-          <button class="sign-up-btn">sign up</button>
+        <div class="brands">
+          <img src="assets/img/traveloka_logo 2.png" alt="traveloka" />
+          <img src="assets/img/traveloka_logo 3.png" alt="traveloka" />
+          <img src="assets/img/traveloka_logo 4.png" alt="traveloka" />
+          <img src="assets/img/traveloka_logo 5.png" alt="traveloka" />
         </div>
       </div>
-    </header>
-    <main>
-      <section class="hero-container">
-        <div class="hero-content">
-          <h1>Find the place to live your dreams easily here</h1>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi,
-            quam?
-          </p>
-          <form class="form-section" action="">
-            <span><i></i></span>
-            <input
-              id="search-input"
-              name="search"
-              type="text"
-              placeholder="Search Location you want"
-              aria-label=""
-            />
-            <button class="search">Search > </button>
-          </form>
-          <span>our partnership</span>
-          <div class="brands">
-            <img src="" alt="" />
-            <img src="" alt="" />
-            <img src="" alt="" />
-            <img src="" alt="" />
-          </div>
+      <div class="hero-visual">
+        <img src="assets/img/hero-bg.png" alt="heroBg" />
+        <div class="cards-container">
+          <div class="people"></div>
+          <div class="houses"></div>
         </div>
-        <div class="hero-visual">
-          <img src="" alt="" />
-          <div class="cards-container">
-            <div class="people"></div>
-            <div class="houses"></div>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer></footer>
-  </body>
+      </div>
+    </section>
+  </main>
+  <footer></footer>
+</body>
+
 </html>
