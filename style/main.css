@@ -17,7 +17,7 @@
     --padding-pill: 10px 15px;
     --rounded: 50%;
     --padding-cicle: 20px 20px;
-    --font-title :1.5rem;
+    --font-title: 1.5rem;
 
     /* رنگ فرعی/اکسنت (زرد/نارنجی ملایم برای ستاره‌ها و بج‌ها) */
     --accent-color: #f59e0b;
@@ -104,7 +104,8 @@ a {
 
 hr {
     border: none;
-    height: 1px; /* ضخامت خط */
+    height: 1px;
+    /* ضخامت خط */
     background-color: var(--accent-color);
 }
 
@@ -632,7 +633,23 @@ hr {
     gap: var(--item-gap);
 }
 
-.customer-header .customer-title{
+.customer-header .customer-title {
     color: var(--text-main);
     font-size: var(--font-title);
 }
+
+.custumer-review-card {
+    position: relative;
+    width: 100%;
+    height: 740px;
+    margin: 0 auto;
+}
+
+.custumer-review-card .review-bg-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
