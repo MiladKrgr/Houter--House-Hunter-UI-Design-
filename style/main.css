@@ -15,7 +15,9 @@
 
     --border-pill: 25px;
     --padding-pill: 10px 15px;
-    /* --rounded :; */
+    --rounded: 50%;
+    --padding-cicle: 20px 20px;
+    --font-title :1.5rem;
 
     /* رنگ فرعی/اکسنت (زرد/نارنجی ملایم برای ستاره‌ها و بج‌ها) */
     --accent-color: #f59e0b;
@@ -33,10 +35,23 @@
     /* سایز ها */
     --page-padding: 5rem;
 
+    --text-blue: #1d4ed8;
+    --bg-blue: #d7e5f9;
+    --text-green: #047857;
+    --bg-green: #d1fae5;
     --text-danger: #ef4444;
     --danger-light: #fee2e2;
 
     --font-sm: 12px;
+
+
+    --section-gap: 96px;
+    /* فاصله عمودی بین سکشن‌های صفحه */
+    --content-gap: 32px;
+    /* فاصله بین بخش‌های داخل یک سکشن */
+    --item-gap: 16px;
+    /* فاصله‌ی ریزتر بین آیتم‌ها */
+
 
     /* خطوط جداکننده و بوردر کادرها و کارت‌ها */
     --border-color: #e0e3eb;
@@ -50,6 +65,8 @@
 
     /* پس‌زمینه کارت‌های دارای گرادینت/بلور (سفید نیمه‌شفاف) */
     --bg-card: rgba(255, 255, 255, 0.85);
+    --bg-clear: rgba(244, 245, 248, 0.466);
+
 
     /* گرادینت ملایم پشت بخش هیرو (حباب‌های مات رنگی پس‌زمینه) */
     --gradient-glow-green: rgba(24, 212, 149, 0.425);
@@ -84,6 +101,14 @@ a {
 .hero-content p {
     margin: 0;
 }
+
+hr {
+    border: none;
+    height: 1px; /* ضخامت خط */
+    background-color: var(--accent-color);
+}
+
+
 
 /* ================= Header ================= */
 
@@ -274,7 +299,7 @@ a {
     gap: 8px;
 }
 
-.featured-header .badge {
+.badge {
     color: var(--accent-color);
     font-size: var(--font-sm);
 
@@ -282,7 +307,7 @@ a {
 
 .featured-title {
     color: var(--text-main);
-    font-size: 1.5rem;
+    font-size: var(--font-title);
 }
 
 .feature-filter {
@@ -358,14 +383,27 @@ a {
     position: absolute;
     left: 15px;
     bottom: 15px;
-    color: var(--text-danger);
-    background: var(--danger-light);
     border: none;
     font-size: var(--font-sm);
     font-weight: 600;
     border-radius: var(--border-pill);
     padding: 8px 16px;
     cursor: pointer;
+}
+
+.red-badge {
+    color: var(--text-danger);
+    background: var(--danger-light);
+}
+
+.blue-badge {
+    color: var(--text-blue);
+    background: var(--bg-blue);
+}
+
+.green-badge {
+    color: var(--text-green);
+    background: var(--bg-green);
 }
 
 .house-info {
@@ -376,7 +414,7 @@ a {
 }
 
 .house-info h3 {
-    font-size: 1.5rem;
+    font-size: var(--font-title);
     color: var(--text-main);
 }
 
@@ -411,4 +449,190 @@ a {
     /* یا مثلاً 0.85rem */
 
     color: var(--text-muted);
+}
+
+/* ================= Let's Tour ================= */
+
+.tour-section {
+    display: flex;
+    gap: 30px;
+    margin-top: var(--section-gap);
+    padding-left: var(--page-padding);
+    width: 100%;
+}
+
+.tour-info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* کلید معما: محتوا از بالا تا پایین قشنگ کش میاد و باز میشه */
+}
+
+
+
+
+.tour-info p {
+    color: var(--text-muted);
+    max-width: 40ch;
+    line-height: 1.6;
+}
+
+.title {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: var(--accent-color);
+    font-size: var(--font-sm);
+    font-weight: 600
+}
+
+.title::before {
+    content: '';
+    display: inline-block;
+    width: 32px;
+    height: 1.5px;
+    background-color: var(--accent-color);
+}
+
+.tour-title {
+    color: var(--text-main);
+    font-size: var(--font-title);
+}
+
+.house-details {
+    margin-top: var(--content-gap);
+    color: var(--text-muted);
+    height: auto;
+}
+
+.house-details-title {
+    padding-bottom: 1.5rem;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.tour-owner {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: var(--item-gap);
+    /* سیستم ۸ پیکسلی */
+    margin-top: var(--content-gap);
+}
+
+.tour-owner {
+    margin-top: 3rem;
+}
+
+.tour-owner img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.tour-seller-info h4 {
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.tour-seller-info p {
+    font-size: var(--font-sm);
+}
+
+.tour-visual {
+    position: relative;
+    width: 50%;
+}
+
+.tour-contact-btn {
+    color: var(--primary-light);
+    background: var(--primary-color);
+    border: none;
+    border-radius: var(--border-pill);
+    padding: var(--padding-pill);
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.video-preview-wrapper {
+    position: relative;
+    display: inline-block;
+
+}
+
+.video-preview-wrapper .main-tour-image {
+    display: block;
+    width: 440px;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    color: var(--text-main);
+    background: var(--bg-card);
+    padding: var(--padding-cicle);
+    border: none;
+    border-radius: var(--rounded);
+    cursor: pointer;
+
+}
+
+
+/* tour-sub-images */
+
+.tour-sub-images {
+    position: absolute;
+    bottom: -24px;
+    /* یا هر مقداری که لبه بیرون بزنه طبق فیگما */
+    left: -80px;
+    display: flex;
+    align-items: flex-end;
+    /* یا center بسته به تراز عمودی فیگما */
+    gap: var(--item-gap);
+}
+
+.sub-img {
+    width: 110px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 1px rgba(255, 255, 255, 0.1));
+
+}
+
+.tour-sub-images img:first-child {
+    width: 300px;
+    height: 150px;
+}
+
+/* ================= Customer ================= */
+
+.customer-section {
+    margin-top: var(--section-gap);
+}
+
+
+.customer-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--item-gap);
+}
+
+.customer-header .customer-title{
+    color: var(--text-main);
+    font-size: var(--font-title);
 }
