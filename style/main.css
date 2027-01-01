@@ -434,8 +434,8 @@ hr {
 }
 
 .owner img {
-    width: 64px;
-    height: 64px;
+    width: 34px;
+    height: 34px;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -531,8 +531,8 @@ hr {
 }
 
 .tour-owner img {
-    width: 64px;
-    height: 64px;
+    width: 34px;
+    height: 34px;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -622,6 +622,7 @@ hr {
 
 .customer-section {
     margin-top: var(--section-gap);
+    overflow-x: hidden;
 }
 
 
@@ -700,7 +701,15 @@ hr {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: var(--item-gap);
   
+}
+
+.custumer-profile .avatar{
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .profile-info .role {
