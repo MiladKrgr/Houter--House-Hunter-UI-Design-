@@ -631,6 +631,8 @@ hr {
     justify-content: center;
     align-items: center;
     gap: var(--item-gap);
+    overflow: hidden;
+
 }
 
 .customer-header .customer-title {
@@ -638,11 +640,18 @@ hr {
     font-size: var(--font-title);
 }
 
+.review-slider {
+    display: flex;
+    justify-content: center;
+    gap: var(--item-gap);
+}
+
 .custumer-review-card {
     position: relative;
-    width: 100%;
+    width: min(740px , 90vw);
     height: 740px;
     margin: 0 auto;
+    flex-shrink: 0;
 }
 
 .custumer-review-card .review-bg-img {
@@ -651,5 +660,57 @@ hr {
     object-fit: cover;
     border-radius: 16px;
     display: block;
+    margin-top: var(--content-gap);
 }
 
+
+
+.customer-opinion {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(600px, 80%);
+    background: var(--bg-main);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--item-gap);
+    box-shadow: var(--bg-card);
+
+}
+
+.customer-opinion .topic {
+    color: var(--text-main);
+}
+
+.customer-opinion .description {
+    color: var(--text-muted);
+}
+
+.customer-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+.custumer-profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+
+.profile-info .role {
+    color: var(--text-muted);
+}
+
+.customer-raiting i{
+ color: var(--accent-color);
+}
+
+.customer-raiting{
+    color: var(--text-muted);
+}
